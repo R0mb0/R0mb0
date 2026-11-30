@@ -181,13 +181,6 @@
         <a href="https://github.com/bigimichele-beep">bigimichele-beep</a>
     </td>
     <td align="center">
-        <a href="https://github.com/sir-volt">
-            <img src="https://avatars2.githubusercontent.com/u/76060504" width="100px;" alt="sir-volt"/>
-        </a>
-        <br />
-        <a href="https://github.com/sir-volt">Andrea Bianchi</a>
-    </td>
-    <td align="center">
         <a href="https://github.com/supmar23">
             <img src="https://avatars2.githubusercontent.com/u/58643017" width="100px;" alt="supmar23"/>
         </a>
@@ -200,6 +193,13 @@
         </a>
         <br />
         <a href="https://github.com/Francesco-Rossi">Francesco Pio Rossi</a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/sir-volt">
+            <img src="https://avatars2.githubusercontent.com/u/76060504" width="100px;" alt="sir-volt"/>
+        </a>
+        <br />
+        <a href="https://github.com/sir-volt">Andrea Bianchi</a>
     </td>
     <td align="center">
         <a href="https://github.com/Matteo-293473">
