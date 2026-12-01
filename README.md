@@ -188,18 +188,18 @@
         <a href="https://github.com/supmar23">Mario Ciccioni</a>
     </td>
     <td align="center">
-        <a href="https://github.com/Francesco-Rossi">
-            <img src="https://avatars2.githubusercontent.com/u/90980656" width="100px;" alt="Francesco-Rossi"/>
-        </a>
-        <br />
-        <a href="https://github.com/Francesco-Rossi">Francesco Pio Rossi</a>
-    </td>
-    <td align="center">
         <a href="https://github.com/sir-volt">
             <img src="https://avatars2.githubusercontent.com/u/76060504" width="100px;" alt="sir-volt"/>
         </a>
         <br />
         <a href="https://github.com/sir-volt">Andrea Bianchi</a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/Francesco-Rossi">
+            <img src="https://avatars2.githubusercontent.com/u/90980656" width="100px;" alt="Francesco-Rossi"/>
+        </a>
+        <br />
+        <a href="https://github.com/Francesco-Rossi">Francesco Pio Rossi</a>
     </td>
     <td align="center">
         <a href="https://github.com/Matteo-293473">
