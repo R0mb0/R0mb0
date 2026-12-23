@@ -144,18 +144,18 @@
         <a href="https://github.com/jonike">jonike</a>
     </td>
     <td align="center">
-        <a href="https://github.com/abdrysdale">
-            <img src="https://avatars2.githubusercontent.com/u/13297963" width="100px;" alt="abdrysdale"/>
-        </a>
-        <br />
-        <a href="https://github.com/abdrysdale">Alex Drysdale</a>
-    </td>
-    <td align="center">
         <a href="https://github.com/0d1n92">
             <img src="https://avatars2.githubusercontent.com/u/24846081" width="100px;" alt="0d1n92"/>
         </a>
         <br />
         <a href="https://github.com/0d1n92">Enrico Rombaldoni</a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/abdrysdale">
+            <img src="https://avatars2.githubusercontent.com/u/13297963" width="100px;" alt="abdrysdale"/>
+        </a>
+        <br />
+        <a href="https://github.com/abdrysdale">Alex Drysdale</a>
     </td>
     <td align="center">
         <a href="https://github.com/OlimilO1402">
